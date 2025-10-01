@@ -296,8 +296,8 @@ export default {
 					multisig: false,
 					tor: false,
 					bip47: false,
-				},
-			],
+				},          
+				],
 
 			onChainWallets: [
 				{
@@ -377,6 +377,13 @@ export default {
 					link: 'https://github.com/cryptoadvance/specter-desktop',
 					description: 'Desktop GUI for Bitcoin Core optimised to work with hardware wallets & multisig <sup>[7]</sup>',
 					platform: 'Desktop'
+				},
+				{
+					title: 'Valet',
+					link: 'https://www.valet.finance',
+					description: 'Simple Bitcoin wallet with Hosted channels implementation. Perfect for merchants, storage and daily Bitcoin spending',
+					platform: 'Android'
+
 				},
 			],
 
@@ -459,6 +466,13 @@ export default {
 					description: 'Mobile interface for LND, Core Lightning, and Eclair',
 					platform: 'iOS, Android'
 				}
+				{
+					title: 'Valet',
+					link: 'https://www.valet.finance',
+					description: 'Mobile interface for LND, Core and Eclair',
+					platform: 'Android'
+
+				},
 			],
 
 			closedSourceWallets: [
